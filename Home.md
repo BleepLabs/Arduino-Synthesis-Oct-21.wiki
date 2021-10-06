@@ -1,8 +1,6 @@
-All the course notes and code downloads will be posted here.  
-The main "[Bleep Wiki](https://github.com/BleepLabs/Bleep-wiki/wiki)" contains lots of miscellaneous info on coding, synthesis, LEDs, and more. 
-  
 **Using GitHub**     
 All class info, code, and instructions will be posted in this GitHub repository.     
+The main "[Bleep Wiki](https://github.com/BleepLabs/Bleep-wiki/wiki)" contains lots of miscellaneous info on coding, synthesis, LEDs, and more. 
 The code examples for the class can be accessed by clicking `<> Code` in the top left.  
 Zoom recordings will be sent to you via email as this page is public.  
     
