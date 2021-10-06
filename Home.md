@@ -9,7 +9,7 @@ Zoom recordings will be sent to you via email as this page is public.
 ### Class #1  
 What is Arduino?      
 Hardware basics   
-Arduino syntax and functions     
+Arduino syntax and functions. [Arduino reference](https://www.arduino.cc/reference/en/).        
 Code basics   
 "Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)     
       
