@@ -12,6 +12,7 @@ Hardware basics
 Arduino syntax and functions. [Arduino reference](https://www.arduino.cc/reference/en/).        
 Code basics   
 "Homework" [Install Arduino](https://github.com/BleepLabs/dadageek-April-21/wiki/Arduino-software-first-steps)     
+[Commented code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_1)   
       
 ### 2  
 Using the Bleep Base hardware  
