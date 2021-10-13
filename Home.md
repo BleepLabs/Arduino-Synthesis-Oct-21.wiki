@@ -15,9 +15,12 @@ Code basics
 [Commented code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_1)   
       
 ### 2  
-Using the Bleep Base hardware  
-LEDs - [WS2812 library](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip) required. Download it then in Arduino go to `Sketch Your first code     
-Audio    
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_2)     
+Required libraries: [Bounce2](https://github.com/thomasfredericks/Bounce2/archive/refs/heads/master.zip), [WS2812 Serial](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip)  
+Using the Bleep Base hardware    
+LEDs    
+Your first code       
+  
      
 ### 3   
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)    
