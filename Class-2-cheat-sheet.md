@@ -67,8 +67,10 @@ setMaxBrightness(value) Call this in setup to change The highest level brightnes
 `unsigned long` long is 32bits. Unsigned means positive only. This can hold up to 4,294,967,295 which is why we use it to hold the time.  
    
 `float` 32 bit floating point number. These variable are actually stores as equations so they take a little longer to do operations on which is why we only use them when decimal precision is necessary.         
-To make sure you are outputting a float when you do an operation, add a decimal after a fixed value. For example `output = input /12.0`  
-Some functions need a floating point input to do the match correctly. to turn an integer into a float you can cast it  `output = map(float(variable), 0,100,-.5,3.5)` for example.   
+To make sure you are outputting a float when you do an operation, add a decimal after a fixed value.     
+For example `output = input /12.0`     
+Some functions need a floating point input to do the math correctly.    
+To turn an integer into a float you can "cast" it. `output = map(float(variable), 0,100,-.5,3.5)` for example.     
 
 
 
