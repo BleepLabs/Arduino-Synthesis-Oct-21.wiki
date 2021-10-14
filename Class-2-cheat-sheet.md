@@ -23,6 +23,8 @@ You don’t have to set a pin as an input for analogRead.
      
 `!` before a variable means opposite, flipping a variable from 0 to 1 or 1 to 0. `mode=!mode` for example.      
        
+`map(input, input low, input high, output low, output high' Change the range of a value. Say you want to take the range of a pot and cahnge it from 0-1.0 to 100 to 500. The input variable must be a float. `map(pot, 0, 1.0, 100.0, 500.0)' 
+  
 `for (initialization; condition; increment){ } ` repeats the code inside its `{ }` as long as the condition is true.    
 `for (int i = 0; i < 8; i++)  { }` will repeat the code 8 times, incrementing i by one each time.    
      
@@ -35,7 +37,8 @@ If "statement" isn’t true, then execute the code in else’s `{ }`
 `start_bleep_base()` must be called in setup for these functions to work.   
    
 `potRead(select)` Read the pots were select is 0-7. Returns 0-1.0 where 0 is fully turned to the left. This function also smooths the pot reading.       
-`potReadRaw(select)` returns 0-1.0 but without the smoothing. Use this is the smoothed function is too laggy.      
+`potReadRaw(select)` returns 0-1.0 but without the smoothing. Use this is the smoothed function is too laggy.     
+When you call potRead inside a timing `if` it will be very laggy since it's taking time to make a new reading. For the most part, call `potRead` very quickly.  
      
 `pcellRead()` Read the photocell and return 0-1.0 where 0 is dark     
 `pcellReadRaw()` Same as above but without smoothing.     
@@ -59,7 +62,13 @@ Value aka brightness - 0 is off, 1 is the value set by max_brightness.
 setMaxBrightness(value) Call this in setup to change The highest level brightness can be. By default it’s .25   
    
 ### Data Types
-
+`int` 16 bit integer. Can hold a value between -32767 and 32768.  If you go over or under the value will wrap around. If you tried to store 32769 in and `int`, that variable would then hold -32767. This is tru for all integer variables. (ok on Teensy it's a 32 bit integer but on every other system is 16 bit. I talk about it as a 16b and we use it as such so when you see other code its less confusing maybe).   
+    
+`unsigned long` long is 32bits. Unsigned means positive only. This can hold up to 4,294,967,295 which is why we use it to hold the time.  
+   
+`float` 32 bit floating point number. These variable are actually stores as equations so they take a little longer to do operations on which is why we only use them when decimal precision is necessary.         
+To make sure you are outputting a float when you do an operation, add a decimal after a fixed value. For example `output = input /12.0`  
+Some functions need a floating point input to do the match correctly. to turn an integer into a float you can cast it  `output = map(float(variable), 0,100,-.5,3.5)` for example.   
 
 
 
