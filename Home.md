@@ -15,11 +15,12 @@ Code basics
 [Commented code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_1)   
       
 ### 2  
-[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_2)     
+[Commented Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_2)     
 Required libraries: [Bounce2](https://github.com/thomasfredericks/Bounce2/archive/refs/heads/master.zip), [WS2812 Serial](https://github.com/PaulStoffregen/WS2812Serial/archive/refs/heads/master.zip)  
 Using the Bleep Base hardware    
 LEDs    
 Your first code       
+[Cheat sheet / review](https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/wiki/Class-2-cheat-sheet)  
    
 Prompts:  
 * Add more "button modes"  
