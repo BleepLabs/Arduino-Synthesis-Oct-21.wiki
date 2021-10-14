@@ -20,12 +20,15 @@ Required libraries: [Bounce2](https://github.com/thomasfredericks/Bounce2/archiv
 Using the Bleep Base hardware    
 LEDs    
 Your first code       
+   
 Prompts:  
 * Add more "button modes"  
 * Use pots to control the color of the lights separately  
 * Add and LFO to change an LED's variable  
-    
        
+      
+   
+    
 ### 3   
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)    
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)       
