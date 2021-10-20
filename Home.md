@@ -31,6 +31,7 @@ Prompts:
    
     
 ### 3   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_3)     
 The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/The-Teensy-Audio-library)    
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)       
   
