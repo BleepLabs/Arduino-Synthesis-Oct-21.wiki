@@ -23,7 +23,7 @@ You don’t have to set a pin as an input for analogRead.
      
 `!` before a variable means opposite, flipping a variable from 0 to 1 or 1 to 0. `mode=!mode` for example.      
        
-`map(input, input low, input high, output low, output high' Change the range of a value. Say you want to take the range of a pot and cahnge it from 0-1.0 to 100 to 500. The input variable must be a float. `map(pot, 0, 1.0, 100.0, 500.0)' 
+`map(input, input low, input high, output low, output high` Change the range of a value. Say you want to take the range of a pot and cahnge it from 0-1.0 to 100 to 500. The input variable must be a float. `map(pot, 0, 1.0, 100.0, 500.0)' 
   
 `for (initialization; condition; increment){ } ` repeats the code inside its `{ }` as long as the condition is true.    
 `for (int i = 0; i < 8; i++)  { }` will repeat the code 8 times, incrementing i by one each time.    
