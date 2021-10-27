@@ -39,6 +39,7 @@ The Audio library - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/
 Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synthesis-basics)       
   
 ### 4  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_4)     
 Making music with arrays     
 More audio library functions     
       
