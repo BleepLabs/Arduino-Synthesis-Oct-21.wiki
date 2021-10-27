@@ -5,6 +5,7 @@ The code examples for the class can be accessed by clicking `<> Code` in the top
 Zoom recordings will be sent to you via email as this page is public.  
     
 **High tech code sharing system: [Paste is the Place](https://docs.google.com/document/d/1oBrYN54ojTY1UlSxNmihalkF6s6r3IirpRY0Y-UbBBY/edit)**   
+You can also make a [gist](https://gist.github.com/) and send me a link to it. No need to make an account.  
    
 **Tentative class schedule:**   
   
