@@ -4,6 +4,8 @@ The main "[Bleep Wiki](https://github.com/BleepLabs/Bleep-wiki/wiki)" contains l
 The code examples for the class can be accessed by clicking `<> Code` in the top left.  
 Zoom recordings will be sent to you via email as this page is public.  
     
+**High tech code sharing system: [Paste is the Place](https://docs.google.com/document/d/1oBrYN54ojTY1UlSxNmihalkF6s6r3IirpRY0Y-UbBBY/edit)**   
+   
 **Tentative class schedule:**   
   
 ### Class #1  
