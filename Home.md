@@ -42,7 +42,16 @@ Synth basics - [Notes](https://github.com/BleepLabs/dadageek-April-21/wiki/Synth
 [Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_4)     
 Making music with arrays     
 More audio library functions     
-      
+         
+Prompts:  
+* More sequencer sounds  
+* Add another mode to the sequencer that uses the same sounds but changes what arrays they are using  
+* More fx in series or parallel   
+
+[Sublime text](https://www.sublimetext.com/3)  
+[vscode](https://learn.sparkfun.com/tutorials/efficient-arduino-programming-with-arduino-cli-and-visual-studio-code/all)  
+
+       
 ### 5   
 Audio input    
 Making noise   
