@@ -70,5 +70,5 @@ Putting it all together
   
     
 ### Online Exhibition   
-TBA    
+Nov 17th  
 
