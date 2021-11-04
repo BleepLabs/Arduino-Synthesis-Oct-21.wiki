@@ -53,6 +53,7 @@ Prompts:
 
        
 ### 5   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_5)     
 Audio input    
 Making noise   
   
