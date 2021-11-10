@@ -58,6 +58,7 @@ Audio input
 Making noise   
   
 ### 6  
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_6)       
 Using the photocell   
 Pots as switches   
 Arpeggiators    
