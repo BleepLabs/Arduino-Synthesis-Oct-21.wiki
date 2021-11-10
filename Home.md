@@ -58,8 +58,10 @@ Audio input
 Making noise   
   
 ### 6  
-Changing sound. Effects and modulation    
-Using sensors     
+Using the photocell   
+Pots as switches   
+Arpeggiators    
+More effects    
     
 ### 7  
 MIDI  
