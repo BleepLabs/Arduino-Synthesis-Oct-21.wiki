@@ -61,6 +61,7 @@ Making noise
 Using the photocell   
 Pots as switches   
 Arpeggiators    
+Tuning and scales   
 More effects    
     
 ### 7  
