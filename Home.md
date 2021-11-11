@@ -67,6 +67,7 @@ More effects
     
 ### 7  
 MIDI  
+John-Mikes fancy library  
 Putting it all together    
        
 ### 8   
