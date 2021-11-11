@@ -64,7 +64,7 @@ Pots as switches
 Arpeggiators    
 Tuning and scales   
 More effects    
-   One thing I forgot to mention about filters in series. If the are the same type with the same settings, like 3 low passes in a row, the drop off, aka poles, of the output will be more abrupt and the resonance will be louder.  
+   One thing I forgot to mention about filters in series. If they are the same type with the same settings, like 3 low passes in a row, the drop off, aka poles, of the output will be more abrupt and the resonance will be louder.  
     
 ### 7  
 MIDI  
