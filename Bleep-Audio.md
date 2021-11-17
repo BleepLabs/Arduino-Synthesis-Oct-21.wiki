@@ -30,7 +30,7 @@ Can also be used as a granular effect.
 `start_location(loc)` - Where to start playing the bank in samples, as in which place in the array. 0 by default.     
 `play_length(len)` -  How long to play in samples before stopping or looping. Max length by default.   
 `loop(enable)` - set to 1 to loop. 0 by default.   
-`play()` - Start playing based on `start_location` and `play_length`;
+`play()` - Start playing based on `start_location` and `play_length`   
 `record()` - Start recording to the array.  
 `stop()` - Stop playing or recording.  
 `current_location()` - Returns the current location in samples.   
