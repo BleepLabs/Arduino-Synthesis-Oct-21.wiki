@@ -69,6 +69,8 @@ More effects
 ### 7  
 MIDI  
 Download libraries: [bleep_base_2v1](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/libraries/bleep_base_2v1) and [bleep_audio](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/libraries/bleep_audio)   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_7)       
+
    
        
 ### 8   
