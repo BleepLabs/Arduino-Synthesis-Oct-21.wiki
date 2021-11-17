@@ -10,7 +10,7 @@ One output.
 `begin(delayline, max_len, dly_len, redux, lerp)`  
 delayline - a `short` array to be used for the delay
 max_len - length of array    
-dly_len - starting delay length. 1 is the shortest, max_len is the longest  
+dly_len - starting delay length. 1 is the longest, max_len is the shortest
 redux - rate reduction of sample rate. Whole numbers only. A value of 1 would reduce the sample rate by half, making it twice as long but at only 22kHz  
 lerp - Speed of play head interpolation to desired delay length. 0 Is fastest. Whole numbers only.  
 `length()` - set delay length in samples, 0 to `max_len.  
