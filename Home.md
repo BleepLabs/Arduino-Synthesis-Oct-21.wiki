@@ -79,5 +79,5 @@ Putting it all together
   
     
 ### Online Exhibition   
-Nov 17th  
+[Nov 20th](https://www.eventbrite.com/e/dadageek-exhibition-fall-2021-austin-studio-tour-event-tickets-198361734287?aff=odeimcmailchimp&mc_cid=49a3d2a270&mc_eid=b27720dca6)    
 
