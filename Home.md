@@ -74,8 +74,24 @@ Download libraries: [bleep_base_2v1](https://downgit.github.io/#/home?url=https:
    
        
 ### 8   
-Putting it all together   
+[Code](https://downgit.github.io/#/home?url=https://github.com/BleepLabs/Arduino-Synthesis-Oct-21/tree/main/Class_code/Class_8)       
+[Switch case](https://www.arduino.cc/reference/en/language/structure/control-structure/switchcase/)  
+Here's the example I gave for `while` and its corresponding `for` statement.
+
+  `for (int i = 0; i < 8; i = i + 1)  {  
+    //the stuff  
+    }`  
     
+  Is the same as:    
+    
+  `int i=0;  
+  while(i<8){  
+    //the stuff  
+    i++;  
+  }`  
+  
+There is also [do while](https://www.arduino.cc/reference/en/language/structure/control-structure/dowhile/)  
+
   
     
 ### Online Exhibition   
